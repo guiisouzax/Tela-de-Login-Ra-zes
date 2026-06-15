@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raízes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://admin.raizestecnologia.com.br/favicon/icone.png">
+</head>
+<script>
+    function toggleSenha() {
+        const input = document.getElementById('senha');
+        const icone = document.querySelector('.eye-icon');
+        
+        if (input.type === 'password'){
+            input.type = 'text';
+            icone.classList.remove('fa-eye');
+            icone.classList.add('fa-eye-slash');
+        }else{
+            input.type = 'password';
+            icone.classList.remove('fa-eye-slash');
+            icone.classList.add('fa-eye');
+        }
+
+    }
+</script>
+<body>
+    <div class="page-wrapper">
+        <img src="img/raizes.png" alt="Financy" class="logo">
+    <div class="login-container">
+        <h2>Fazer login</h2>
+        <p>Entre na sua conta para continuar</p>
+
+        <div class="input-group">
+            <label for="email">E-mail</label>
+            <div class="input-icon">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="email" placeholder="mail@exemplo.com">
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="senha">Senha</label>
+            <div class="input-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="senha" placeholder="Digite sua senha">
+                <i class="fa-regular fa-eye eye-icon" onclick="toggleSenha()"></i>
+            </div>
+        </div>
+
+        <div class="options">
+            <label class="remember">
+                <input type="checkbox">
+                <span>Lembrar-me</span>
+            </label>
+            <a href="#">Recuperar Senha</a>
+        </div>
+
+        <button class="btn"><b>Entrar</b></button>
+
+        <div class="divider">
+            <hr>
+            <span class="texto">ou</span>
+            <hr>
+        </div>
+
+        <p class="register-text">Ainda não tem uma conta?</p>
+
+        <button class="register-btn">
+            <i class="fa-regular fa-user"></i>
+            <b>Criar conta</b>
+        </button>
+    </div>
+    <div class="creditos">Desenvolvido por Guilherme Souza ©2026</div>
+    
+</body>
+</html>
